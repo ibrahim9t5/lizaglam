@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LizGlam - Luxury Jewelry</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Top Bar -->
+  <div class="top-bar">Free Shipping on Orders Over $75</div>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <span class="logo-diamond"><svg viewBox="0 0 40 50" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="dg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F5E6A3"/><stop offset="50%" stop-color="#C9A84C"/><stop offset="100%" stop-color="#A8882E"/></linearGradient></defs><polygon points="20,2 36,18 20,48 4,18" fill="url(#dg)"/><polygon points="20,2 36,18 20,22 4,18" fill="#F5E6A3" opacity="0.45"/><circle cx="20" cy="10" r="1.5" fill="#fff" opacity="0.9"/><circle cx="14" cy="20" r="1" fill="#fff" opacity="0.6"/></svg></span>
+        <span class="logo-text"><span class="liz">Liz</span><span class="glam">Glam</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="kids.html">Kids</a>
+        <a href="size-guide.html">Size Guide</a>
+        <a href="care.html">Jewelry Care</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-icons">
+        <a href="cart.html" class="cart-icon">&#128722; <span class="cart-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <canvas id="sparkle-canvas"></canvas>
+    <div class="hero-content">
+      <h1>Elegance <span>Redefined</span></h1>
+      <p>Discover handcrafted luxury jewelry designed for those who dare to shine. Every piece tells a story of timeless beauty.</p>
+      <a href="shop.html" class="btn btn-gold">Shop Collection</a>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="section-title">
+      <h2>Shop by Category</h2>
+      <div class="gold-line"></div>
+      <p>Find the perfect piece for every occasion</p>
+    </div>
+    <div class="categories-grid container">
+      <a href="shop.html" class="category-card" data-category="necklaces">
+        <div class="cat-bg"></div>
+        <div class="overlay"></div>
+        <div class="cat-content">
+          <h3>Necklaces</h3>
+          <p>Statement pieces & delicate chains</p>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card" data-category="earrings">
+        <div class="cat-bg"></div>
+        <div class="overlay"></div>
+        <div class="cat-content">
+          <h3>Earrings</h3>
+          <p>Hoops, studs & drops</p>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card" data-category="bracelets">
+        <div class="cat-bg"></div>
+        <div class="overlay"></div>
+        <div class="cat-content">
+          <h3>Bracelets</h3>
+          <p>Bangles, cuffs & chains</p>
+        </div>
+      </a>
+      <a href="shop.html" class="category-card" data-category="rings">
+        <div class="cat-bg"></div>
+        <div class="overlay"></div>
+        <div class="cat-content">
+          <h3>Rings</h3>
+          <p>Bands, stacking sets & signets</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section section-alt">
+    <div class="section-title">
+      <h2>Featured Collection</h2>
+      <div class="gold-line"></div>
+      <p>Our most loved pieces, curated for you</p>
+    </div>
+    <div class="product-grid container" id="featured-products"></div>
+  </section>
+
+  <!-- Kids Banner -->
+  <section class="banner">
+    <h2>Little <span>Glamour</span></h2>
+    <p>Adorable, safe, and stylish jewelry made just for kids. Explore our magical collection.</p>
+    <a href="kids.html" class="btn btn-outline">Shop Kids</a>
+  </section>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="features">
+      <div class="feature-item">
+        <div class="feature-icon">&#9830;</div>
+        <h4>Premium Quality</h4>
+        <p>Handcrafted with the finest materials and attention to detail</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">&#128230;</div>
+        <h4>Free Shipping</h4>
+        <p>Complimentary shipping on all orders over $75</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">&#128260;</div>
+        <h4>Easy Returns</h4>
+        <p>30-day hassle-free return policy on all items</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">&#128274;</div>
+        <h4>Secure Checkout</h4>
+        <p>Your payment information is always safe and secure</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h3>Join the LizGlam Family</h3>
+    <p>Subscribe for exclusive offers, new arrivals, and styling tips</p>
+    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>LizGlam</h4>
+        <p>Luxury jewelry crafted with passion. Each piece is designed to make you feel extraordinary.</p>
+        <div class="social-links">
+          <a href="#">FB</a>
+          <a href="#">IG</a>
+          <a href="#">TW</a>
+          <a href="#">PT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="kids.html">Kids Jewelry</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="care.html">Jewelry Care</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="terms.html#refund">Refund Policy</a></li>
+          <li><a href="terms.html#delivery">Delivery Info</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: hello@lizglam.com<br>Phone: +1 (555) 123-4567<br>Mon - Fri: 9AM - 6PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 LizGlam. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

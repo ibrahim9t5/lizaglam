@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - LizGlam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+
+  <div class="top-bar">Free Shipping on Orders Over $75</div>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <span class="logo-diamond"><svg viewBox="0 0 40 50" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="dg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F5E6A3"/><stop offset="50%" stop-color="#C9A84C"/><stop offset="100%" stop-color="#A8882E"/></linearGradient></defs><polygon points="20,2 36,18 20,48 4,18" fill="url(#dg)"/><polygon points="20,2 36,18 20,22 4,18" fill="#F5E6A3" opacity="0.45"/><circle cx="20" cy="10" r="1.5" fill="#fff" opacity="0.9"/><circle cx="14" cy="20" r="1" fill="#fff" opacity="0.6"/></svg></span>
+        <span class="logo-text"><span class="liz">Liz</span><span class="glam">Glam</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="kids.html">Kids</a>
+        <a href="size-guide.html">Size Guide</a>
+        <a href="care.html">Jewelry Care</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-icons">
+        <a href="cart.html" class="cart-icon">&#128722; <span class="cart-count">0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Contact <span>Us</span></h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+  </section>
+
+  <section class="section">
+    <div class="contact-grid container">
+
+      <!-- Contact Info -->
+      <div>
+        <h2 style="font-size:1.8rem;margin-bottom:30px;">Get in Touch</h2>
+        <p style="color:#555;margin-bottom:30px;">Have a question about an order, need help with sizing, or just want to say hello? We'd love to hear from you.</p>
+
+        <div class="contact-info-card">
+          <div class="icon">&#9993;</div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@lizglam.com</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="icon">&#9742;</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+1 (555) 123-4567</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="icon">&#9201;</div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Monday - Friday: 9AM - 6PM EST<br>Saturday: 10AM - 4PM EST<br>Sunday: Closed</p>
+          </div>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="icon">&#9873;</div>
+          <div>
+            <h4>Address</h4>
+            <p>123 Glamour Avenue<br>Suite 456<br>New York, NY 10001</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div>
+        <h2 style="font-size:1.8rem;margin-bottom:30px;">Send a Message</h2>
+        <form class="contact-form" onsubmit="handleContactForm(event)">
+          <label for="contact-name">Full Name *</label>
+          <input type="text" id="contact-name" placeholder="Your full name" required>
+
+          <label for="contact-email">Email Address *</label>
+          <input type="email" id="contact-email" placeholder="your@email.com" required>
+
+          <label for="contact-subject">Subject</label>
+          <select id="contact-subject">
+            <option value="">Select a topic</option>
+            <option value="order">Order Inquiry</option>
+            <option value="sizing">Sizing Help</option>
+            <option value="returns">Returns & Refunds</option>
+            <option value="wholesale">Wholesale Inquiry</option>
+            <option value="other">Other</option>
+          </select>
+
+          <label for="contact-order">Order Number (if applicable)</label>
+          <input type="text" id="contact-order" placeholder="e.g. LG-12345">
+
+          <label for="contact-message">Message *</label>
+          <textarea id="contact-message" placeholder="How can we help you?" required></textarea>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-alt">
+    <div class="section-title">
+      <h2>Frequently Asked Questions</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="content-section" style="padding-top:0;">
+      <h3>How long does shipping take?</h3>
+      <p>Standard shipping takes 5-7 business days. Express shipping (2-3 days) and overnight options are also available. See our <a href="terms.html#delivery" style="color:var(--gold);">delivery page</a> for full details.</p>
+
+      <h3>What is your return policy?</h3>
+      <p>We accept returns within 30 days of delivery for items in original, unworn condition. See our <a href="terms.html#refund" style="color:var(--gold);">refund policy</a> for complete details.</p>
+
+      <h3>Is your kids' jewelry safe?</h3>
+      <p>All our kids' jewelry is made with nickel-free, hypoallergenic materials and is designed to be safe for children aged 5 and above.</p>
+
+      <h3>Do you offer gift wrapping?</h3>
+      <p>Yes! All orders come in our signature LizGlam gift box. Premium gift wrapping with a personalized message is available at checkout for $4.99.</p>
+
+      <h3>How do I find my ring size?</h3>
+      <p>Visit our <a href="size-guide.html" style="color:var(--gold);">size guide</a> for detailed instructions on measuring your ring, bracelet, and necklace size.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>LizGlam</h4>
+        <p>Luxury jewelry crafted with passion.</p>
+        <div class="social-links">
+          <a href="#">FB</a><a href="#">IG</a><a href="#">TW</a><a href="#">PT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="kids.html">Kids Jewelry</a></li>
+          <li><a href="size-guide.html">Size Guide</a></li>
+          <li><a href="care.html">Jewelry Care</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: hello@lizglam.com<br>Phone: +1 (555) 123-4567</p>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 LizGlam. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
