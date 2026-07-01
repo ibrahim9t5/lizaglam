@@ -1,4 +1,4 @@
-/* ===== LizGlam - White, Black & Gold Theme with Glam Effects ===== */
+/* ===== Lizelle - White, Black & Gold Theme with Glam Effects ===== */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&display=swap');
 
 :root {
@@ -138,11 +138,7 @@ nav {
   display: inline-block;
 }
 
-.logo-text .liz {
-  color: var(--black);
-}
-
-.logo-text .glam {
+.logo-text .lizelle {
   background: linear-gradient(135deg, var(--gold-lighter), var(--gold), var(--gold-lighter), var(--gold-dark), var(--gold-lighter));
   background-size: 300% 100%;
   -webkit-background-clip: text;

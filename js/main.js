@@ -1,4 +1,4 @@
-// ===== LizGlam - Main JavaScript =====
+// ===== Lizelle - Main JavaScript =====
 
 // Product Data with demo images from picsum.photos (jewelry-themed seeds)
 const products = [
@@ -70,7 +70,7 @@ const categoryImages = {
 };
 
 // Cart State
-let cart = JSON.parse(localStorage.getItem('lizglam_cart')) || [];
+let cart = JSON.parse(localStorage.getItem('lizelle_cart')) || [];
 
 // ===== Initialize =====
 document.addEventListener('DOMContentLoaded', () => {
@@ -219,7 +219,7 @@ function initCategoryImages() {
 
 // ===== Cart Functions =====
 function saveCart() {
-  localStorage.setItem('lizglam_cart', JSON.stringify(cart));
+  localStorage.setItem('lizelle_cart', JSON.stringify(cart));
   updateCartCount();
 }
 
@@ -436,7 +436,7 @@ function handleNewsletter(e) {
   e.preventDefault();
   const input = e.target.querySelector('input');
   if (input.value) {
-    showToast('Welcome to the LizGlam family!');
+    showToast('Welcome to the Lizelle family!');
     input.value = '';
   }
 }
