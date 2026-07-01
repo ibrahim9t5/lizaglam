@@ -1,0 +1,305 @@
+/* ===== Kids Page - Playful Theme ===== */
+
+/* Kids Top Bar */
+.kids-top-bar {
+  background: linear-gradient(90deg, #FFB6C1, #FFD700, #87CEEB, #DDA0DD, #FFB6C1) !important;
+  background-size: 300% 100% !important;
+  animation: kids-gradient 6s ease infinite !important;
+  color: var(--black) !important;
+  font-weight: 600 !important;
+}
+
+@keyframes kids-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes kids-float {
+  0%, 100% { transform: translateY(100%) scale(0.8); opacity: 0; }
+  10% { opacity: 0.8; }
+  50% { transform: translateY(-200px) scale(1.1); opacity: 0.6; }
+  90% { opacity: 0; }
+  100% { transform: translateY(-400px) scale(0.9); opacity: 0; }
+}
+
+@keyframes kids-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes kids-wiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  75% { transform: rotate(-5deg); }
+}
+
+/* Kids Hero */
+.kids-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 40%, #0f3460 100%);
+  color: var(--white);
+  padding: 100px 20px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.kids-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(255,182,193,0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 30%, rgba(135,206,235,0.1) 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 80%, rgba(221,160,221,0.08) 0%, transparent 50%);
+}
+
+.kids-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 10% 20%, rgba(255,215,0,0.7) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 25% 70%, rgba(255,182,193,0.6) 0%, transparent 100%),
+    radial-gradient(2px 2px at 40% 15%, rgba(135,206,235,0.7) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 55% 85%, rgba(221,160,221,0.5) 0%, transparent 100%),
+    radial-gradient(2px 2px at 70% 25%, rgba(255,215,0,0.6) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 85% 65%, rgba(255,182,193,0.5) 0%, transparent 100%),
+    radial-gradient(2px 2px at 95% 10%, rgba(135,206,235,0.6) 0%, transparent 100%);
+  animation: sparkle-twinkle 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.kids-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.kids-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.kids-hero h1 span {
+  background: linear-gradient(135deg, #FFD700, #FFB6C1, #87CEEB, #DDA0DD, #FFD700);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: kids-gradient 4s ease infinite;
+}
+
+.kids-hero p {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 25px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kids-hero-badges {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.kids-badge {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,215,0,0.3);
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.9);
+  backdrop-filter: blur(4px);
+}
+
+/* Floating Icons */
+.kids-floating-icons {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.float-icon {
+  position: absolute;
+  bottom: -30px;
+  font-size: 1.8rem;
+  animation: kids-float 8s ease-in-out infinite;
+  opacity: 0;
+}
+
+/* Kids Feature Cards */
+.kids-features-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.kids-feature-card {
+  text-align: center;
+  padding: 35px 20px;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-radius: 16px;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.kids-feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 16px 16px 0 0;
+}
+
+.kids-feature-card:nth-child(1)::before { background: linear-gradient(90deg, #FFB6C1, #FF69B4); }
+.kids-feature-card:nth-child(2)::before { background: linear-gradient(90deg, #87CEEB, #4169E1); }
+.kids-feature-card:nth-child(3)::before { background: linear-gradient(90deg, #DDA0DD, #9370DB); }
+.kids-feature-card:nth-child(4)::before { background: linear-gradient(90deg, #FFD700, #FFA500); }
+
+.kids-feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.kids-feature-icon {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  display: inline-block;
+  animation: kids-bounce 2s ease-in-out infinite;
+}
+
+.kids-feature-card:nth-child(2) .kids-feature-icon { animation-delay: 0.3s; }
+.kids-feature-card:nth-child(3) .kids-feature-icon { animation-delay: 0.6s; }
+.kids-feature-card:nth-child(4) .kids-feature-icon { animation-delay: 0.9s; }
+
+.kids-feature-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.kids-feature-card p {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* Kids Products Section */
+.kids-products-section {
+  background: linear-gradient(180deg, var(--off-white), var(--white));
+}
+
+/* Override product card style on kids page */
+[data-page="kids"] .product-card {
+  border-radius: 12px;
+  border: 1px solid #f0e0f0;
+}
+
+[data-page="kids"] .product-card:hover::after {
+  border-color: #DDA0DD;
+  border-radius: 12px;
+}
+
+[data-page="kids"] .product-badge {
+  background: linear-gradient(135deg, #FF69B4, #DDA0DD) !important;
+  border-radius: 50px;
+}
+
+[data-page="kids"] .add-to-cart:hover {
+  background: linear-gradient(135deg, #FF69B4, #DDA0DD) !important;
+}
+
+/* Kids Safety Banner */
+.kids-safety-banner {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: var(--white);
+  padding: 70px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.kids-safety-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1.5px 1.5px at 15% 30%, rgba(255,215,0,0.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 50% 70%, rgba(255,182,193,0.3) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 85% 20%, rgba(135,206,235,0.4) 0%, transparent 100%);
+  animation: sparkle-twinkle 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.kids-safety-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.kids-safety-icon {
+  font-size: 5rem;
+  flex-shrink: 0;
+  animation: kids-wiggle 3s ease-in-out infinite;
+}
+
+.kids-safety-content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  background: linear-gradient(135deg, #FFD700, #FFB6C1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.kids-safety-content p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.7;
+}
+
+.kids-safety-content .btn-outline {
+  border-color: #FFD700;
+  color: #FFD700;
+}
+
+.kids-safety-content .btn-outline:hover {
+  background: #FFD700;
+  color: var(--black);
+}
+
+/* Kids Size Section */
+.kids-size-section {
+  background: var(--off-white);
+}
+
+.kids-size-section h2 {
+  font-size: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .kids-hero h1 { font-size: 2.5rem; }
+  .kids-hero { padding: 70px 20px 60px; }
+  .kids-safety-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .kids-safety-icon { font-size: 3.5rem; }
+  .float-icon { font-size: 1.4rem; }
+}
+
+@media (max-width: 480px) {
+  .kids-hero h1 { font-size: 2rem; }
+  .kids-hero-badges { flex-direction: column; align-items: center; }
+}
