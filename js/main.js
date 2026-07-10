@@ -3,61 +3,61 @@
 // Product Data with demo images from picsum.photos (jewelry-themed seeds)
 const products = [
   // Necklaces
-  { id: 1, name: "Golden Serpent Chain", category: "necklaces", price: 89.99, badge: "Bestseller",
+  { id: 1, name: "Golden Serpent Chain", category: "necklaces", price: 4500, badge: "Bestseller",
     img: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=500&fit=crop" },
-  { id: 2, name: "Pearl Drop Pendant", category: "necklaces", price: 65.00, badge: "",
+  { id: 2, name: "Pearl Drop Pendant", category: "necklaces", price: 3500, badge: "",
     img: "https://images.unsplash.com/photo-1515562141589-67f0d569b6fc?w=400&h=500&fit=crop" },
-  { id: 3, name: "Layered Bar Necklace", category: "necklaces", price: 49.99, badge: "New",
+  { id: 3, name: "Layered Bar Necklace", category: "necklaces", price: 2800, badge: "New",
     img: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=500&fit=crop" },
-  { id: 4, name: "Onyx Statement Collar", category: "necklaces", price: 120.00, badge: "",
+  { id: 4, name: "Onyx Statement Collar", category: "necklaces", price: 6500, badge: "",
     img: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=400&h=500&fit=crop" },
 
   // Earrings
-  { id: 5, name: "Crystal Hoop Earrings", category: "earrings", price: 42.00, badge: "Bestseller",
+  { id: 5, name: "Crystal Hoop Earrings", category: "earrings", price: 2200, badge: "Bestseller",
     img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=500&fit=crop" },
-  { id: 6, name: "Gold Stud Set", category: "earrings", price: 35.00, badge: "",
+  { id: 6, name: "Gold Stud Set", category: "earrings", price: 1800, badge: "",
     img: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=400&h=500&fit=crop" },
-  { id: 7, name: "Dangle Pearl Drops", category: "earrings", price: 55.00, badge: "New",
+  { id: 7, name: "Dangle Pearl Drops", category: "earrings", price: 2900, badge: "New",
     img: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=400&h=500&fit=crop" },
-  { id: 8, name: "Minimalist Cuff Earrings", category: "earrings", price: 28.00, badge: "",
+  { id: 8, name: "Minimalist Cuff Earrings", category: "earrings", price: 1500, badge: "",
     img: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&h=500&fit=crop" },
 
   // Bracelets
-  { id: 9, name: "Gold Chain Bracelet", category: "bracelets", price: 58.00, badge: "",
+  { id: 9, name: "Gold Chain Bracelet", category: "bracelets", price: 3200, badge: "",
     img: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=500&fit=crop" },
-  { id: 10, name: "Bangle Stack Set", category: "bracelets", price: 75.00, badge: "Bestseller",
+  { id: 10, name: "Bangle Stack Set", category: "bracelets", price: 3900, badge: "Bestseller",
     img: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=500&fit=crop" },
-  { id: 11, name: "Charm Link Bracelet", category: "bracelets", price: 45.00, badge: "",
+  { id: 11, name: "Charm Link Bracelet", category: "bracelets", price: 2500, badge: "",
     img: "https://images.unsplash.com/photo-1602752250015-52934bc45613?w=400&h=500&fit=crop" },
-  { id: 12, name: "Tennis Bracelet", category: "bracelets", price: 95.00, badge: "New",
+  { id: 12, name: "Tennis Bracelet", category: "bracelets", price: 5200, badge: "New",
     img: "https://images.unsplash.com/photo-1600721391776-b5cd0e0048f9?w=400&h=500&fit=crop" },
 
   // Rings
-  { id: 13, name: "Signet Ring", category: "rings", price: 52.00, badge: "",
+  { id: 13, name: "Signet Ring", category: "rings", price: 2800, badge: "",
     img: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=500&fit=crop" },
-  { id: 14, name: "Stacking Ring Set", category: "rings", price: 39.99, badge: "Bestseller",
+  { id: 14, name: "Stacking Ring Set", category: "rings", price: 2100, badge: "Bestseller",
     img: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&h=500&fit=crop" },
-  { id: 15, name: "Bold Dome Ring", category: "rings", price: 48.00, badge: "",
+  { id: 15, name: "Bold Dome Ring", category: "rings", price: 2600, badge: "",
     img: "https://images.unsplash.com/photo-1589674781759-c21c37956a44?w=400&h=500&fit=crop" },
-  { id: 16, name: "Twisted Band Ring", category: "rings", price: 32.00, badge: "New",
+  { id: 16, name: "Twisted Band Ring", category: "rings", price: 1700, badge: "New",
     img: "https://images.unsplash.com/photo-1598560917505-59a3ad559071?w=400&h=500&fit=crop" },
 
   // Kids
-  { id: 17, name: "Rainbow Charm Bracelet", category: "kids", price: 18.99, badge: "Kids",
+  { id: 17, name: "Rainbow Charm Bracelet", category: "kids", price: 999, badge: "Kids",
     img: "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?w=400&h=500&fit=crop" },
-  { id: 18, name: "Butterfly Stud Earrings", category: "kids", price: 15.00, badge: "Kids",
+  { id: 18, name: "Butterfly Stud Earrings", category: "kids", price: 799, badge: "Kids",
     img: "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?w=400&h=500&fit=crop" },
-  { id: 19, name: "Star Pendant Necklace", category: "kids", price: 22.00, badge: "Kids",
+  { id: 19, name: "Star Pendant Necklace", category: "kids", price: 1200, badge: "Kids",
     img: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&h=500&fit=crop" },
-  { id: 20, name: "Heart Locket", category: "kids", price: 25.00, badge: "Kids",
+  { id: 20, name: "Heart Locket", category: "kids", price: 1350, badge: "Kids",
     img: "https://images.unsplash.com/photo-1576022162028-1f4f3b9e47c1?w=400&h=500&fit=crop" },
-  { id: 21, name: "Daisy Chain Anklet", category: "kids", price: 14.99, badge: "Kids",
+  { id: 21, name: "Daisy Chain Anklet", category: "kids", price: 750, badge: "Kids",
     img: "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=400&h=500&fit=crop" },
-  { id: 22, name: "Unicorn Ring", category: "kids", price: 12.00, badge: "Kids",
+  { id: 22, name: "Unicorn Ring", category: "kids", price: 650, badge: "Kids",
     img: "https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=400&h=500&fit=crop" },
-  { id: 23, name: "Beaded Friendship Set", category: "kids", price: 19.99, badge: "Kids",
+  { id: 23, name: "Beaded Friendship Set", category: "kids", price: 1100, badge: "Kids",
     img: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=500&fit=crop&q=80" },
-  { id: 24, name: "Mini Crown Tiara", category: "kids", price: 28.00, badge: "Kids",
+  { id: 24, name: "Mini Crown Tiara", category: "kids", price: 1500, badge: "Kids",
     img: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=400&h=500&fit=crop" },
 ];
 
@@ -133,13 +133,13 @@ function initSparkles() {
       this.age = 0;
       this.rotation = Math.random() * Math.PI * 2;
       this.rotSpeed = (Math.random() - 0.5) * 0.05;
-      // Gold color variations
+      // Emerald & Gold color variations
       const colors = [
-        [201, 168, 76],
-        [245, 230, 163],
-        [232, 212, 139],
+        [212, 175, 55],
+        [226, 204, 110],
+        [11, 91, 59],
         [255, 255, 255],
-        [168, 136, 46],
+        [195, 191, 42],
       ];
       this.color = colors[Math.floor(Math.random() * colors.length)];
     }
@@ -285,7 +285,7 @@ function createProductCard(product) {
       <div class="product-info">
         <p class="category">${product.category}</p>
         <h3>${product.name}</h3>
-        <p class="price">$${product.price.toFixed(2)}</p>
+        <p class="price">PKR ${product.price.toFixed(0)}</p>
         <button class="add-to-cart" onclick="addToCart(${product.id})">Add to Cart</button>
       </div>
     </div>
@@ -336,7 +336,7 @@ function renderCart() {
   }
 
   const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
-  const shipping = subtotal > 75 ? 0 : 5.99;
+  const shipping = subtotal > 5000 ? 0 : 250;
   const total = subtotal + shipping;
 
   cartContent.innerHTML = `
@@ -361,7 +361,7 @@ function renderCart() {
                 <span>${item.name}</span>
               </div>
             </td>
-            <td>$${item.price.toFixed(2)}</td>
+            <td>PKR ${item.price.toFixed(0)}</td>
             <td>
               <div class="qty-control">
                 <button onclick="updateQty(${item.id}, -1)">&minus;</button>
@@ -369,7 +369,7 @@ function renderCart() {
                 <button onclick="updateQty(${item.id}, 1)">+</button>
               </div>
             </td>
-            <td>$${(item.price * item.qty).toFixed(2)}</td>
+            <td>PKR ${(item.price * item.qty).toFixed(0)}</td>
             <td><button class="remove-btn" onclick="removeFromCart(${item.id})">&times;</button></td>
           </tr>
         `).join('')}
@@ -378,9 +378,9 @@ function renderCart() {
 
     <div class="cart-summary">
       <h3>Order Summary</h3>
-      <div class="summary-row"><span>Subtotal</span><span>$${subtotal.toFixed(2)}</span></div>
-      <div class="summary-row"><span>Shipping</span><span>${shipping === 0 ? 'FREE' : '$' + shipping.toFixed(2)}</span></div>
-      <div class="summary-row total"><span>Total</span><span>$${total.toFixed(2)}</span></div>
+      <div class="summary-row"><span>Subtotal</span><span>PKR ${subtotal.toFixed(0)}</span></div>
+      <div class="summary-row"><span>Shipping</span><span>${shipping === 0 ? 'FREE' : 'PKR ' + shipping.toFixed(0)}</span></div>
+      <div class="summary-row total"><span>Total</span><span>PKR ${total.toFixed(0)}</span></div>
       <button class="btn btn-gold" style="width:100%;margin-top:20px;" onclick="openCheckout()">Proceed to Checkout</button>
       <a href="shop.html" style="display:block;text-align:center;margin-top:15px;color:#888;font-size:0.85rem;">Continue Shopping</a>
     </div>
