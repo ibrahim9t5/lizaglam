@@ -10,12 +10,14 @@
 
   <div class="top-bar">Free Shipping on Orders Over PKR 5,000</div>
 
+  <div class="logo-banner">
+    <a href="index.html">
+      <img src="images/newLOGO.png" alt="Lizelle Jewellery Store" class="logo-img">
+    </a>
+  </div>
+
   <header>
     <nav>
-      <a href="index.html" class="logo">
-        <span class="logo-diamond"><svg viewBox="0 0 44 55" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="dg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F5E6A3"/><stop offset="50%" stop-color="#D4AF37"/><stop offset="100%" stop-color="#A8882E"/></linearGradient><linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A8882E"/><stop offset="50%" stop-color="#F5E6A3"/><stop offset="100%" stop-color="#A8882E"/></linearGradient></defs><ellipse cx="22" cy="42" rx="18" ry="10" fill="none" stroke="url(#rg)" stroke-width="3"/><path d="M14,35 L22,10 L30,35" fill="none" stroke="url(#dg)" stroke-width="1.8"/><polygon points="22,6 31,19 22,32 13,19" fill="url(#dg)"/><polygon points="22,6 31,19 22,21 13,19" fill="#F5E6A3" opacity="0.45"/><circle cx="22" cy="12" r="1.3" fill="#fff" opacity="0.9"/><circle cx="18" cy="20" r="0.7" fill="#fff" opacity="0.6"/></svg></span>
-        <span class="logo-text"><span class="lizelle">Lizelle</span></span>
-      </a>
       <button class="menu-toggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -47,54 +49,46 @@
   <!-- Checkout Modal -->
   <div class="modal-overlay" id="checkout-modal">
     <div class="modal" style="position:relative;">
-      <button class="close-modal" onclick="closeCheckout()">&times;</button>
+      <button class="close-modal" id="closeCheckoutBtn">&times;</button>
       <h2>Checkout</h2>
-      <form onsubmit="placeOrder(event)">
+      <form id="checkoutForm">
         <label for="checkout-name">Full Name *</label>
         <input type="text" id="checkout-name" placeholder="Your full name" required>
 
-        <label for="checkout-email">Email Address *</label>
-        <input type="email" id="checkout-email" placeholder="your@email.com" required>
+        <label for="checkout-phone">Phone Number *</label>
+        <input type="tel" id="checkout-phone" placeholder="+92-3XX-XXXXXXX" required>
 
-        <label for="checkout-phone">Phone Number</label>
-        <input type="tel" id="checkout-phone" placeholder="+92-3XX-XXXXXXX">
+        <label for="checkout-email">Email Address (optional)</label>
+        <input type="email" id="checkout-email" placeholder="your@email.com">
 
         <label for="checkout-address">Shipping Address *</label>
-        <input type="text" id="checkout-address" placeholder="Street address" required>
+        <input type="text" id="checkout-address" placeholder="House #, Street, Area" required>
 
         <div class="modal-row">
           <div>
             <label for="checkout-city">City *</label>
-            <input type="text" id="checkout-city" placeholder="City" required>
+            <div style="position:relative">
+              <input type="text" id="checkout-city-search" placeholder="Search city..." autocomplete="off" required>
+              <select id="checkout-city" style="display:none"></select>
+              <div id="city-dropdown" style="display:none;position:absolute;top:100%;left:0;right:0;max-height:200px;overflow-y:auto;background:#fff;border:1px solid var(--gray-light);border-radius:0 0 8px 8px;z-index:10;"></div>
+            </div>
           </div>
           <div>
-            <label for="checkout-zip">ZIP Code *</label>
-            <input type="text" id="checkout-zip" placeholder="ZIP" required>
+            <label for="checkout-country">Country</label>
+            <select id="checkout-country" disabled>
+              <option value="Pakistan" selected>Pakistan</option>
+            </select>
           </div>
         </div>
 
-        <label for="checkout-country">Country *</label>
-        <select id="checkout-country" required>
-          <option value="">Select country</option>
-          <option value="US">United States</option>
-          <option value="CA">Canada</option>
-          <option value="UK">United Kingdom</option>
-          <option value="AU">Australia</option>
-          <option value="OTHER">Other</option>
-        </select>
-
-        <label for="checkout-shipping">Shipping Method *</label>
-        <select id="checkout-shipping" required>
-          <option value="standard">Standard (5-7 days) - PKR 250</option>
-          <option value="express">Express (2-3 days) - PKR 500</option>
-          <option value="overnight">Overnight - PKR 1,000</option>
-        </select>
-
-        <div class="highlight-box" style="margin-top:10px;">
-          <p style="font-size:0.85rem;"><strong>Payment:</strong> In a production environment, a secure payment gateway (Stripe, PayPal) would be integrated here.</p>
+        <div class="highlight-box" style="margin-top:15px;background:var(--off-white);padding:14px 18px;border-radius:8px;border:1px solid var(--gray-light);">
+          <p style="font-size:0.9rem;margin:0;"><strong>Payment Method:</strong> Cash on Delivery (COD)</p>
+          <p style="font-size:0.8rem;color:#666;margin:5px 0 0;">Pay when your order arrives at your doorstep.</p>
         </div>
 
-        <button type="submit" class="btn btn-gold" style="width:100%;margin-top:20px;">Place Order</button>
+        <div id="checkout-order-summary" style="margin-top:15px;background:var(--off-white);padding:14px 18px;border-radius:8px;border:1px solid var(--gray-light);"></div>
+
+        <button type="submit" class="btn btn-gold" style="width:100%;margin-top:20px;">Place Order - Cash on Delivery</button>
       </form>
     </div>
   </div>
@@ -104,8 +98,9 @@
       <div class="footer-col">
         <h4>Lizelle</h4>
         <p>Luxury jewelry crafted with passion.</p>
-        <div class="social-links">
-          <a href="#">FB</a><a href="#">IG</a><a href="#">TW</a><a href="#">PT</a>
+        <div class="social-links" id="social-links">
+          <a href="#" id="social-fb" target="_blank">FB</a>
+          <a href="#" id="social-ig" target="_blank">IG</a>
         </div>
       </div>
       <div class="footer-col">
@@ -126,17 +121,18 @@
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
-        <p>Email: business@lizelle.store<br>Phone: +92-323-9380730<br>Islamabad, Pakistan</p>
+        <p id="footer-contact-info">Loading...</p>
       </div>
     </div>
     <div class="footer-bottom"><p>&copy; 2026 Lizelle. All rights reserved.</p></div>
   </footer>
 
   <!-- WhatsApp Button -->
-  <a href="https://wa.me/923239380730" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <a href="#" id="whatsapp-link" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp" style="display:none">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
   <script src="js/main.js"></script>
+  <script src="js/settings-loader.js"></script>
 </body>
 </html>

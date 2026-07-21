@@ -6,8 +6,8 @@
   --gold-light: #C3BF2A;
   --gold-lighter: #E2CC6E;
   --gold-dark: #B8962D;
-  --black: #0B5B3B;
-  --black-light: #3D7465;
+  --black: #112a1f;
+  --black-light: #1a3d2e;
   --white: #FFFFFF;
   --off-white: #FFF4EC;
   --gray: #888888;
@@ -99,10 +99,35 @@ ul { list-style: none; }
   animation: gold-shine 4s ease-in-out infinite;
 }
 
+/* ===== Logo Banner ===== */
+.logo-banner {
+  background: url('../images/cover.png') center/cover no-repeat;
+  text-align: center;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid var(--gold-dark);
+  overflow: visible;
+  position: relative;
+  z-index: 2;
+}
+
+.logo-banner a {
+  display: inline-block;
+}
+
+.logo-img {
+  height: 300px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 2px 8px rgba(212,175,55,0.3));
+}
+
 /* ===== Header / Nav ===== */
 header {
-  background: var(--white);
-  border-bottom: 1px solid var(--gray-light);
+  background: #112a1f;
+  border-bottom: 1px solid rgba(212,175,55,0.3);
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -110,53 +135,14 @@ header {
 
 nav {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   padding: 12px 20px;
   max-width: 1200px;
   margin: 0 auto;
+  gap: 30px;
 }
 
-/* ===== Aesthetic Logo ===== */
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.logo-img {
-  height: 50px;
-  width: auto;
-}
-
-.logo-text {
-  font-family: 'Playfair Display', serif;
-  font-size: 2.2rem;
-  font-weight: 900;
-  letter-spacing: 1px;
-  position: relative;
-  display: inline-block;
-}
-
-.logo-text .lizelle {
-  background: linear-gradient(135deg, var(--gold-lighter), var(--gold), var(--gold-lighter), var(--gold-dark), var(--gold-lighter));
-  background-size: 300% 100%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: glitter-bg 4s ease infinite;
-}
-
-.logo-diamond {
-  position: relative;
-  display: inline-block;
-}
-
-.logo-diamond svg {
-  height: 36px;
-  width: 36px;
-  filter: drop-shadow(0 0 6px rgba(212,175,55,0.5));
-}
 
 .nav-links {
   display: flex;
@@ -169,6 +155,7 @@ nav {
   text-transform: uppercase;
   letter-spacing: 1.5px;
   font-weight: 500;
+  color: rgba(255,255,255,0.85);
   transition: color 0.3s;
   position: relative;
 }
@@ -194,10 +181,11 @@ nav {
 
 .nav-icons a {
   font-size: 1.2rem;
+  color: var(--gold);
   transition: color 0.3s;
 }
 
-.nav-icons a:hover { color: var(--gold); }
+.nav-icons a:hover { color: var(--gold-lighter); }
 
 .cart-icon {
   position: relative;
@@ -234,7 +222,7 @@ nav {
 .menu-toggle span {
   width: 25px;
   height: 2px;
-  background: var(--black);
+  background: var(--gold);
   transition: 0.3s;
 }
 
@@ -246,7 +234,7 @@ nav {
     top: 100%;
     left: 0;
     right: 0;
-    background: var(--white);
+    background: #112a1f;
     flex-direction: column;
     padding: 20px;
     border-bottom: 2px solid var(--gold);
@@ -296,7 +284,7 @@ nav {
 
 /* ===== Hero Section - Glamorous ===== */
 .hero {
-  background: linear-gradient(135deg, #084830 0%, var(--black) 40%, var(--black-light) 100%);
+  background: linear-gradient(135deg, #0d2218 0%, var(--black) 40%, var(--black-light) 100%);
   color: var(--white);
   padding: 120px 20px;
   text-align: center;
@@ -746,7 +734,7 @@ nav {
 
 /* ===== Banner - Glamorous ===== */
 .banner {
-  background: linear-gradient(135deg, #084830, var(--black), var(--black-light));
+  background: linear-gradient(135deg, #0d2218, var(--black), var(--black-light));
   color: var(--white);
   padding: 100px 20px;
   text-align: center;
@@ -889,7 +877,7 @@ footer::before {
 
 /* ===== Page Header - Glamorous ===== */
 .page-header {
-  background: linear-gradient(135deg, #084830, var(--black), var(--black-light));
+  background: linear-gradient(135deg, #0d2218, var(--black), var(--black-light));
   color: var(--white);
   padding: 70px 20px;
   text-align: center;
@@ -1317,7 +1305,6 @@ footer::before {
   .cart-table th:nth-child(4),
   .cart-table td:nth-child(4) { display: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
-  .logo-text { font-size: 1.6rem; }
 }
 
 @media (max-width: 480px) {
@@ -1325,8 +1312,8 @@ footer::before {
   .nav-icons { gap: 12px; }
   .footer-grid { grid-template-columns: 1fr; }
   .product-grid { grid-template-columns: 1fr; }
-  .logo-diamond svg { height: 28px; width: 28px; }
-  .logo-text { font-size: 1.4rem; }
+  .logo-banner { height: 170px; }
+  .logo-img { height: 200px; }
 }
 
 /* ===== Filter Bar ===== */

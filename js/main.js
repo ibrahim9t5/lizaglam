@@ -1,65 +1,7 @@
 // ===== Lizelle - Main JavaScript =====
 
-// Product Data with demo images from picsum.photos (jewelry-themed seeds)
-const products = [
-  // Necklaces
-  { id: 1, name: "Golden Serpent Chain", category: "necklaces", price: 4500, badge: "Bestseller",
-    img: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=500&fit=crop" },
-  { id: 2, name: "Pearl Drop Pendant", category: "necklaces", price: 3500, badge: "",
-    img: "https://images.unsplash.com/photo-1515562141589-67f0d569b6fc?w=400&h=500&fit=crop" },
-  { id: 3, name: "Layered Bar Necklace", category: "necklaces", price: 2800, badge: "New",
-    img: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=500&fit=crop" },
-  { id: 4, name: "Onyx Statement Collar", category: "necklaces", price: 6500, badge: "",
-    img: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=400&h=500&fit=crop" },
-
-  // Earrings
-  { id: 5, name: "Crystal Hoop Earrings", category: "earrings", price: 2200, badge: "Bestseller",
-    img: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=500&fit=crop" },
-  { id: 6, name: "Gold Stud Set", category: "earrings", price: 1800, badge: "",
-    img: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=400&h=500&fit=crop" },
-  { id: 7, name: "Dangle Pearl Drops", category: "earrings", price: 2900, badge: "New",
-    img: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=400&h=500&fit=crop" },
-  { id: 8, name: "Minimalist Cuff Earrings", category: "earrings", price: 1500, badge: "",
-    img: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=400&h=500&fit=crop" },
-
-  // Bracelets
-  { id: 9, name: "Gold Chain Bracelet", category: "bracelets", price: 3200, badge: "",
-    img: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=500&fit=crop" },
-  { id: 10, name: "Bangle Stack Set", category: "bracelets", price: 3900, badge: "Bestseller",
-    img: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=500&fit=crop" },
-  { id: 11, name: "Charm Link Bracelet", category: "bracelets", price: 2500, badge: "",
-    img: "https://images.unsplash.com/photo-1602752250015-52934bc45613?w=400&h=500&fit=crop" },
-  { id: 12, name: "Tennis Bracelet", category: "bracelets", price: 5200, badge: "New",
-    img: "https://images.unsplash.com/photo-1600721391776-b5cd0e0048f9?w=400&h=500&fit=crop" },
-
-  // Rings
-  { id: 13, name: "Signet Ring", category: "rings", price: 2800, badge: "",
-    img: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=500&fit=crop" },
-  { id: 14, name: "Stacking Ring Set", category: "rings", price: 2100, badge: "Bestseller",
-    img: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&h=500&fit=crop" },
-  { id: 15, name: "Bold Dome Ring", category: "rings", price: 2600, badge: "",
-    img: "https://images.unsplash.com/photo-1589674781759-c21c37956a44?w=400&h=500&fit=crop" },
-  { id: 16, name: "Twisted Band Ring", category: "rings", price: 1700, badge: "New",
-    img: "https://images.unsplash.com/photo-1598560917505-59a3ad559071?w=400&h=500&fit=crop" },
-
-  // Kids
-  { id: 17, name: "Rainbow Charm Bracelet", category: "kids", price: 999, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1535632787350-4e68ef0ac584?w=400&h=500&fit=crop" },
-  { id: 18, name: "Butterfly Stud Earrings", category: "kids", price: 799, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1596944924616-7b38e7cfac36?w=400&h=500&fit=crop" },
-  { id: 19, name: "Star Pendant Necklace", category: "kids", price: 1200, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&h=500&fit=crop" },
-  { id: 20, name: "Heart Locket", category: "kids", price: 1350, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1576022162028-1f4f3b9e47c1?w=400&h=500&fit=crop" },
-  { id: 21, name: "Daisy Chain Anklet", category: "kids", price: 750, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=400&h=500&fit=crop" },
-  { id: 22, name: "Unicorn Ring", category: "kids", price: 650, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=400&h=500&fit=crop" },
-  { id: 23, name: "Beaded Friendship Set", category: "kids", price: 1100, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=500&fit=crop&q=80" },
-  { id: 24, name: "Mini Crown Tiara", category: "kids", price: 1500, badge: "Kids",
-    img: "https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=400&h=500&fit=crop" },
-];
+// Product data loaded from API
+let products = [];
 
 // Category background images
 const categoryImages = {
@@ -73,10 +15,18 @@ const categoryImages = {
 let cart = JSON.parse(localStorage.getItem('lizelle_cart')) || [];
 
 // ===== Initialize =====
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', async () => {
   updateCartCount();
   initMobileMenu();
   initSparkles();
+
+  // Load products from API
+  try {
+    const res = await fetch('/api/products.php');
+    products = await res.json();
+  } catch (e) {
+    console.error('Failed to load products from API:', e);
+  }
 
   // Page-specific init
   const page = document.body.dataset.page;
@@ -84,7 +34,10 @@ document.addEventListener('DOMContentLoaded', () => {
     renderFeaturedProducts();
     initCategoryImages();
   }
-  if (page === 'shop') renderShopProducts();
+  if (page === 'shop') {
+    await loadShopCategories();
+    renderShopProducts();
+  }
   if (page === 'kids') renderKidsProducts();
   if (page === 'cart') renderCart();
 });
@@ -274,19 +227,26 @@ function showToast(message) {
   setTimeout(() => toast.classList.remove('show'), 2500);
 }
 
+// ===== HTML Escape Helper =====
+function esc(str) {
+  const div = document.createElement('div');
+  div.textContent = String(str);
+  return div.innerHTML;
+}
+
 // ===== Render Product Card =====
 function createProductCard(product) {
   return `
-    <div class="product-card" data-category="${product.category}">
+    <div class="product-card" data-category="${esc(product.category)}">
       <div class="product-img">
-        <img src="${product.img}" alt="${product.name}" loading="lazy">
-        ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+        <img src="${esc(product.img)}" alt="${esc(product.name)}" loading="lazy">
+        ${product.badge ? `<span class="product-badge">${esc(product.badge)}</span>` : ''}
       </div>
       <div class="product-info">
-        <p class="category">${product.category}</p>
-        <h3>${product.name}</h3>
+        <p class="category">${esc(product.category)}</p>
+        <h3>${esc(product.name)}</h3>
         <p class="price">PKR ${product.price.toFixed(0)}</p>
-        <button class="add-to-cart" onclick="addToCart(${product.id})">Add to Cart</button>
+        <button class="add-to-cart" data-product-id="${product.id}">Add to Cart</button>
       </div>
     </div>
   `;
@@ -298,6 +258,24 @@ function renderFeaturedProducts() {
   if (!grid) return;
   const featured = products.filter(p => p.badge === 'Bestseller' || p.badge === 'New').slice(0, 8);
   grid.innerHTML = featured.map(createProductCard).join('');
+}
+
+// ===== Load Shop Categories =====
+async function loadShopCategories() {
+  try {
+    const res = await fetch('/api/categories.php');
+    const cats = await res.json();
+    const filterBar = document.getElementById('shopFilterBar');
+    if (filterBar && cats.length) {
+      const buttons = cats
+        .filter(c => c.slug !== 'kids')
+        .map(c => `<button class="filter-btn" data-filter="${esc(c.slug)}">${esc(c.name)}</button>`)
+        .join('');
+      filterBar.innerHTML = '<button class="filter-btn active" data-filter="all">All</button>' + buttons;
+    }
+  } catch (e) {
+    console.error('Failed to load categories:', e);
+  }
 }
 
 // ===== Shop Page =====
@@ -356,21 +334,21 @@ function renderCart() {
             <td>
               <div class="cart-item-info">
                 <div class="cart-item-thumb">
-                  <img src="${item.img}" alt="${item.name}">
+                  <img src="${esc(item.img)}" alt="${esc(item.name)}">
                 </div>
-                <span>${item.name}</span>
+                <span>${esc(item.name)}</span>
               </div>
             </td>
             <td>PKR ${item.price.toFixed(0)}</td>
             <td>
               <div class="qty-control">
-                <button onclick="updateQty(${item.id}, -1)">&minus;</button>
+                <button data-qty-id="${item.id}" data-qty-delta="-1">&minus;</button>
                 <span>${item.qty}</span>
-                <button onclick="updateQty(${item.id}, 1)">+</button>
+                <button data-qty-id="${item.id}" data-qty-delta="1">+</button>
               </div>
             </td>
             <td>PKR ${(item.price * item.qty).toFixed(0)}</td>
-            <td><button class="remove-btn" onclick="removeFromCart(${item.id})">&times;</button></td>
+            <td><button class="remove-btn" data-remove-id="${item.id}">&times;</button></td>
           </tr>
         `).join('')}
       </tbody>
@@ -381,17 +359,39 @@ function renderCart() {
       <div class="summary-row"><span>Subtotal</span><span>PKR ${subtotal.toFixed(0)}</span></div>
       <div class="summary-row"><span>Shipping</span><span>${shipping === 0 ? 'FREE' : 'PKR ' + shipping.toFixed(0)}</span></div>
       <div class="summary-row total"><span>Total</span><span>PKR ${total.toFixed(0)}</span></div>
-      <button class="btn btn-gold" style="width:100%;margin-top:20px;" onclick="openCheckout()">Proceed to Checkout</button>
+      <button class="btn btn-gold" style="width:100%;margin-top:20px;" id="proceedCheckoutBtn">Proceed to Checkout</button>
       <a href="shop.html" style="display:block;text-align:center;margin-top:15px;color:#888;font-size:0.85rem;">Continue Shopping</a>
     </div>
   `;
 }
+
+// ===== Pakistan Cities =====
+const pakistanCities = [
+  'Abbottabad','Ahmadpur East','Arifwala','Attock','Bahawalnagar','Bahawalpur','Bannu',
+  'Batagram','Bhakkar','Bhalwal','Bhimber','Burewala','Chakwal','Chaman','Charsadda',
+  'Chiniot','Chishtian','Dadu','Dera Ghazi Khan','Dera Ismail Khan','Dina','Dinga',
+  'Faisalabad','Fateh Jang','Ghotki','Gilgit','Gojra','Gujranwala','Gujrat',
+  'Hafizabad','Haripur','Haroonabad','Hasilpur','Hyderabad','Islamabad','Jacobabad',
+  'Jalalpur Jattan','Jampur','Jatoi','Jauharabad','Jhang','Jhelum','Kamalia','Kamoke',
+  'Kandhkot','Karachi','Kasur','Khairpur','Khanewal','Khanpur','Kharian','Khushab',
+  'Kohat','Kot Addu','Kotli','Kotri','Lahore','Lala Musa','Larkana','Layyah','Liaqatpur',
+  'Lodhran','Malakand','Mandi Bahauddin','Mansehra','Mardan','Mian Channu','Mianwali',
+  'Mingora','Mirpur','Mirpur Khas','Multan','Muridke','Murree','Muzaffarabad',
+  'Muzaffargarh','Nawabshah','Nowshera','Okara','Pakpattan','Pano Aqil','Pasrur',
+  'Peshawar','Quetta','Rahim Yar Khan','Rajanpur','Rawalpindi','Renala Khurd',
+  'Sadiqabad','Sahiwal','Samundri','Sargodha','Shahdadkot','Shahdadpur','Shahkot',
+  'Shangla','Sheikhupura','Shikarpur','Sialkot','Sibi','Skardu','Sukkur','Swabi',
+  'Swat','Tando Adam','Tando Allahyar','Tando Muhammad Khan','Tank','Taxila',
+  'Toba Tek Singh','Turbat','Vehari','Wah Cantt','Wazirabad','Zhob','Ziarat'
+];
 
 // ===== Checkout =====
 function openCheckout() {
   if (cart.length === 0) return;
   const overlay = document.getElementById('checkout-modal');
   if (overlay) overlay.classList.add('show');
+  initCityDropdown();
+  renderCheckoutSummary();
 }
 
 function closeCheckout() {
@@ -399,30 +399,189 @@ function closeCheckout() {
   if (overlay) overlay.classList.remove('show');
 }
 
-function placeOrder(e) {
-  e.preventDefault();
-  const form = e.target;
-  const name = form.querySelector('#checkout-name').value;
-  const email = form.querySelector('#checkout-email').value;
+function initCityDropdown() {
+  const searchInput = document.getElementById('checkout-city-search');
+  const dropdown = document.getElementById('city-dropdown');
+  if (!searchInput || !dropdown) return;
 
-  if (!name || !email) {
+  function showCities(filter = '') {
+    const filtered = filter
+      ? pakistanCities.filter(c => c.toLowerCase().includes(filter.toLowerCase()))
+      : pakistanCities;
+    if (filtered.length === 0) {
+      dropdown.innerHTML = '<div style="padding:10px;color:#888;font-size:0.85rem;">No cities found</div>';
+    } else {
+      dropdown.innerHTML = filtered.map(c =>
+        `<div class="city-option" style="padding:10px 14px;cursor:pointer;font-size:0.9rem;border-bottom:1px solid #f0f0f0;" data-city="${c}">${c}</div>`
+      ).join('');
+    }
+    dropdown.style.display = 'block';
+  }
+
+  searchInput.addEventListener('focus', () => showCities(searchInput.value));
+  searchInput.addEventListener('input', () => showCities(searchInput.value));
+
+  dropdown.addEventListener('click', (e) => {
+    const option = e.target.closest('[data-city]');
+    if (option) {
+      searchInput.value = option.dataset.city;
+      dropdown.style.display = 'none';
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('#checkout-city-search') && !e.target.closest('#city-dropdown')) {
+      dropdown.style.display = 'none';
+    }
+  });
+
+  // Hover effect
+  dropdown.addEventListener('mouseover', (e) => {
+    const option = e.target.closest('.city-option');
+    if (option) option.style.background = '#f5f5f5';
+  });
+  dropdown.addEventListener('mouseout', (e) => {
+    const option = e.target.closest('.city-option');
+    if (option) option.style.background = '';
+  });
+}
+
+function renderCheckoutSummary() {
+  const el = document.getElementById('checkout-order-summary');
+  if (!el) return;
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const shipping = subtotal > 5000 ? 0 : 250;
+  const total = subtotal + shipping;
+  el.innerHTML = `
+    <p style="font-size:0.85rem;margin:0 0 8px;"><strong>Order Summary</strong></p>
+    ${cart.map(item => `<p style="font-size:0.8rem;margin:2px 0;color:#555;">${esc(item.name)} x${item.qty} — PKR ${(item.price * item.qty).toLocaleString()}</p>`).join('')}
+    <hr style="margin:8px 0;border:none;border-top:1px solid #ddd;">
+    <p style="font-size:0.8rem;margin:2px 0;">Subtotal: PKR ${subtotal.toLocaleString()}</p>
+    <p style="font-size:0.8rem;margin:2px 0;">Shipping: ${shipping === 0 ? 'FREE' : 'PKR ' + shipping.toLocaleString()}</p>
+    <p style="font-size:0.9rem;margin:6px 0 0;"><strong>Total: PKR ${total.toLocaleString()}</strong></p>
+  `;
+}
+
+async function placeOrder(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('checkout-name').value.trim();
+  const phone = document.getElementById('checkout-phone').value.trim();
+  const email = document.getElementById('checkout-email').value.trim();
+  const address = document.getElementById('checkout-address').value.trim();
+  const city = document.getElementById('checkout-city-search').value.trim();
+
+  if (!name || !phone || !address || !city) {
     showToast('Please fill in all required fields');
     return;
   }
 
-  cart = [];
-  saveCart();
+  const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const shipping = subtotal > 5000 ? 0 : 250;
+  const total = subtotal + shipping;
 
-  const modal = document.querySelector('.modal');
-  modal.innerHTML = `
-    <div class="order-success">
-      <h2>Order Placed!</h2>
-      <p>Thank you, ${name}! Your order has been placed successfully.</p>
-      <p>A confirmation email will be sent to ${email}.</p>
-      <a href="index.html" class="btn btn-gold">Back to Home</a>
-    </div>
-  `;
+  const orderData = {
+    customer_name: name,
+    customer_phone: phone,
+    customer_email: email,
+    address: address,
+    city: city,
+    items: cart,
+    subtotal: subtotal,
+    shipping: shipping,
+    total: total,
+  };
+
+  try {
+    const res = await fetch('/api/orders.php', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(orderData),
+    });
+    const data = await res.json();
+
+    if (data.success) {
+      cart = [];
+      saveCart();
+
+      const modal = document.querySelector('#checkout-modal .modal');
+      modal.innerHTML = `
+        <div class="order-success" style="text-align:center;padding:40px 20px;">
+          <h2 style="color:var(--gold);margin-bottom:12px;">Order Placed!</h2>
+          <p style="font-size:1.1rem;">Thank you, ${esc(name)}!</p>
+          <p style="margin:10px 0;font-size:0.95rem;">Your order number is <strong>${esc(data.order_number)}</strong></p>
+          <p style="color:#666;font-size:0.85rem;">Payment: Cash on Delivery</p>
+          <p style="color:#666;font-size:0.85rem;">We will contact you at ${esc(phone)} to confirm.</p>
+          <a href="index.html" class="btn btn-gold" style="margin-top:20px;">Back to Home</a>
+        </div>
+      `;
+    } else {
+      showToast(data.error || 'Failed to place order');
+    }
+  } catch (err) {
+    showToast('Connection error. Please try again.');
+  }
 }
+
+// Init checkout form listener and event delegation
+document.addEventListener('DOMContentLoaded', () => {
+  const checkoutForm = document.getElementById('checkoutForm');
+  if (checkoutForm) {
+    checkoutForm.addEventListener('submit', placeOrder);
+  }
+  const closeBtn = document.getElementById('closeCheckoutBtn');
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closeCheckout);
+  }
+
+  // Event delegation for dynamic buttons
+  document.addEventListener('click', (e) => {
+    // Add to cart buttons
+    const addBtn = e.target.closest('[data-product-id]');
+    if (addBtn) {
+      addToCart(parseInt(addBtn.dataset.productId));
+      return;
+    }
+    // Qty buttons
+    const qtyBtn = e.target.closest('[data-qty-id]');
+    if (qtyBtn) {
+      updateQty(parseInt(qtyBtn.dataset.qtyId), parseInt(qtyBtn.dataset.qtyDelta));
+      return;
+    }
+    // Remove buttons
+    const removeBtn = e.target.closest('[data-remove-id]');
+    if (removeBtn) {
+      removeFromCart(parseInt(removeBtn.dataset.removeId));
+      return;
+    }
+    // Proceed to checkout
+    if (e.target.closest('#proceedCheckoutBtn')) {
+      openCheckout();
+      return;
+    }
+  });
+
+  // Contact form
+  const contactForm = document.querySelector('.contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', handleContactForm);
+  }
+
+  // Newsletter form
+  const newsletterForm = document.querySelector('.newsletter-form');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', handleNewsletter);
+  }
+
+  // Shop filter buttons
+  const filterBar = document.querySelector('.filter-bar');
+  if (filterBar) {
+    filterBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-filter]');
+      if (btn) renderShopProducts(btn.dataset.filter);
+    });
+  }
+});
 
 // ===== Contact Form =====
 function handleContactForm(e) {
